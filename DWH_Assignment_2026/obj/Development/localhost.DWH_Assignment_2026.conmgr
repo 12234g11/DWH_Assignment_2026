@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.DWH_Assignment_2026"
+  DTS:DTSID="{5BAEAFCD-594A-43AD-9530-5462AE093979}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=DWH_Assignment_2026;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-DWH_Assignment_2026-{5BAEAFCD-594A-43AD-9530-5462AE093979}localhost.DWH_Assignment_2026;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
